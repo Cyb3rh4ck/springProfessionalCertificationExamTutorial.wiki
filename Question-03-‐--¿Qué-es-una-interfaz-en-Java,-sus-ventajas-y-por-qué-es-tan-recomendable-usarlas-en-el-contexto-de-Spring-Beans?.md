@@ -1,4 +1,4 @@
-¡Muy buena pregunta! Vamos a explorar qué es una **interfaz** en Java, sus ventajas y por qué es tan recomendable usarlas en el contexto de **Spring Beans**.
+Qué es una **interfaz** en Java, sus ventajas y por qué es tan recomendable usarlas en el contexto de **Spring Beans**.
 
 ---
 
